@@ -4,7 +4,7 @@
 
 ## 실행
 
-Node.js 20.9 이상에서 다음 명령을 실행하고 http://localhost:3000 을 엽니다.
+Node.js 22 이상에서 다음 명령을 실행하고 http://localhost:3000 을 엽니다.
 
 ```sh
 npm ci
