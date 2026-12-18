@@ -1,0 +1,253 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Installed Hanyang Haeseo";
+  src: local("HYhaeseo"), local("한양해서");
+  font-weight: 400;
+  unicode-range: U+3400-9FFF;
+}
+
+@font-face {
+  font-family: "Study UKai";
+  src: url("/fonts/hanja-ukai.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3400-9FFF;
+}
+
+@font-face {
+  font-family: "Study TW-Kai";
+  src: url("/fonts/hanja-tw-kai.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+613C, U+654E, U+6669, U+6DF8, U+7232, U+7523, U+784F, U+7D76, U+90DE, U+9115, U+9854, U+985A;
+}
+
+@font-face {
+  font-family: "Study Myeongjo";
+  src: url("/fonts/hanja-myeongjo.woff") format("woff");
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  unicode-range: U+3400-9FFF;
+}
+
+:root {
+  --bg: #ffffff;
+  --bg-card: #f8fafc;
+  --bg-input: #f1f5f9;
+  --text: #0f172a;
+  --text-muted: #64748b;
+  --border: #e2e8f0;
+  --accent: #1e3a5f;
+  --accent-light: #dbeafe;
+  --correct: #16a34a;
+  --correct-bg: #dcfce7;
+  --incorrect: #dc2626;
+  --incorrect-bg: #fee2e2;
+  --partial: #d97706;
+  --partial-bg: #fef3c7;
+  --hanja-font: "Installed Hanyang Haeseo", "Study UKai", "Study TW-Kai", "Noto Serif CJK KR", "Source Han Serif KR", serif;
+}
+
+[data-hanja-typeface="myeongjo"] {
+  --hanja-font: "MS Mincho", "ＭＳ 明朝", "Study Myeongjo", serif;
+}
+
+.dark {
+  --bg: #0f172a;
+  --bg-card: #1e293b;
+  --bg-input: #334155;
+  --text: #f1f5f9;
+  --text-muted: #94a3b8;
+  --border: #334155;
+  --accent: #60a5fa;
+  --accent-light: #1e3a5f;
+  --correct: #4ade80;
+  --correct-bg: #14532d;
+  --incorrect: #f87171;
+  --incorrect-bg: #7f1d1d;
+  --partial: #fbbf24;
+  --partial-bg: #78350f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  transition: background-color 0.2s, color 0.2s;
+  font-family: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
+
+.hanja-char {
+  font-family: var(--hanja-font);
+  font-weight: 400;
+  font-synthesis: none;
+  line-height: 1;
+  letter-spacing: -0.02em;
+}
+
+.hanja-card-glyph {
+  font-size: clamp(100px, 22vw, 160px);
+  line-height: 1.16;
+}
+
+.hanja-card-source {
+  align-self: stretch;
+  min-width: 0;
+  margin-top: 1.5rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+.card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+}
+
+.input-field {
+  background-color: var(--bg-input);
+  border: 2px solid var(--border);
+  color: var(--text);
+  border-radius: 12px;
+  padding: 12px 16px;
+  font-size: 1.1rem;
+  width: 100%;
+  outline: none;
+  transition: border-color 0.15s;
+  font-family: inherit;
+}
+
+.input-field:focus {
+  border-color: var(--accent);
+}
+
+.btn {
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.15s;
+  border: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.btn-primary {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  background-color: transparent;
+  color: var(--text-muted);
+  border: 1px solid var(--border);
+}
+
+.btn-ghost:hover {
+  background-color: var(--bg-input);
+}
+
+.badge-correct {
+  background-color: var(--correct-bg);
+  color: var(--correct);
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.badge-incorrect {
+  background-color: var(--incorrect-bg);
+  color: var(--incorrect);
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.badge-partial {
+  background-color: var(--partial-bg);
+  color: var(--partial);
+  border-radius: 8px;
+  padding: 4px 12px;
+  font-weight: 700;
+  font-size: 0.85rem;
+}
+
+.progress-bar {
+  height: 4px;
+  background-color: var(--border);
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  background-color: var(--accent);
+  border-radius: 9999px;
+  transition: width 0.4s ease;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 3px;
+}
+
+/* Smooth animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%, 60% { transform: translateX(-6px); }
+  40%, 80% { transform: translateX(6px); }
+}
+
+@keyframes pop {
+  0% { transform: scale(0.95); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.25s ease forwards;
+}
+
+.animate-shake {
+  animation: shake 0.35s ease;
+}
+
+.animate-pop {
+  animation: pop 0.2s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

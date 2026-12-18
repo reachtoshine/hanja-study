@@ -1,0 +1,124 @@
+{
+  "lessons": [
+    {
+      "id": 1,
+      "title": "기초 한자"
+    },
+    {
+      "id": 2,
+      "title": "어조사"
+    }
+  ],
+  "hanja": [
+    {
+      "hanja": "水",
+      "meaning": [
+        "물 수"
+      ],
+      "lessons": [
+        1
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "山",
+      "meaning": [
+        "산 산"
+      ],
+      "lessons": [
+        1
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "火",
+      "meaning": [
+        "불 화"
+      ],
+      "lessons": [
+        1
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "木",
+      "meaning": [
+        "나무 목"
+      ],
+      "lessons": [
+        1
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "月",
+      "meaning": [
+        "달 월"
+      ],
+      "lessons": [
+        1
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "日",
+      "meaning": [
+        "해 일"
+      ],
+      "lessons": [
+        1
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "也",
+      "meaning": [
+        "어조사 야"
+      ],
+      "lessons": [
+        2
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "乎",
+      "meaning": [
+        "어조사 호"
+      ],
+      "lessons": [
+        2
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "哉",
+      "meaning": [
+        "어조사 재"
+      ],
+      "lessons": [
+        2
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "矣",
+      "meaning": [
+        "어조사 의"
+      ],
+      "lessons": [
+        2
+      ],
+      "occurrences": []
+    },
+    {
+      "hanja": "之",
+      "meaning": [
+        "어조사 지"
+      ],
+      "lessons": [
+        2
+      ],
+      "occurrences": []
+    }
+  ]
+}

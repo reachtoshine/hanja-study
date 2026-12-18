@@ -1,0 +1,8 @@
+Source: Ministry of Digital Affairs, CNS11643 Chinese Standard Interchange Code
+Full Repertoire (全字庫), TW-Kai (全字庫正楷體).
+https://www.cns11643.gov.tw/
+
+Open Government Data License, version 1.0
+https://data.gov.tw/license
+
+This copy was subset to the characters used in Hanja Study and compressed to WOFF.
